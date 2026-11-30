@@ -26,7 +26,7 @@ type FlipDirection = "next" | "previous" | null;
 
 export default function ThesisBookReader() {
   const [document, setDocument] = useState<PDFDocumentProxy | null>(null);
-  const [totalPages, setTotalPages] = useState(86);
+  const [totalPages, setTotalPages] = useState(91);
   const [page, setPage] = useState(1);
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(true);
@@ -199,7 +199,7 @@ export default function ThesisBookReader() {
         <button className="book-closed" type="button" onClick={() => setOpen(true)} aria-label="Thesis-Buch öffnen">
           <span className="book-cover-spine" aria-hidden="true" />
           <img src="/thesis-book-cover.png" alt="Weißer Hardcoverband der Bachelorarbeit von Nayeem Faisal" />
-          <span className="book-open-cue"><b>BUCH ÖFFNEN</b><small>Interaktive 87-seitige Druckfassung</small></span>
+          <span className="book-open-cue"><b>BUCH ÖFFNEN</b><small>Interaktive 91-seitige Druckfassung</small></span>
         </button>
       ) : (
         <>

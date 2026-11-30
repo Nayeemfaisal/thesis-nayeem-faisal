@@ -757,6 +757,7 @@
   font-weight: 750;
   text-decoration: none;
 }
+.rul-use-case aside a + a { margin-top: 10px; }
 .rul-use-case ol {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

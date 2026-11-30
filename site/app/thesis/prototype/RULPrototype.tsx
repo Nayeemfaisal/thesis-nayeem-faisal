@@ -538,7 +538,7 @@ export default function RULPrototype() {
           <p className="rul-kicker">INTERAKTIVER FORSCHUNGSPROTOTYP · NAYEEM FAISAL</p>
           <h1>Batteriezyklusdaten als <em>RUL-Zustandsbericht.</em></h1>
           <p>Laden Sie eine beliebige CSV-Datei zur Struktur- und Signalanalyse hoch. Dateien, die dem Batterieschema der Thesis entsprechen, erhalten zusätzlich eine RUL-Schätzung, eine Visualisierung der Degradation, eine Wartungsrisikoklasse und exportierbare Ergebnisse.</p>
-          <div className="rul-hero-actions"><a href="#analyser">Analysator öffnen</a><a href="/data/battery-rul-sample.csv" download>Beispiel-CSV herunterladen</a></div>
+          <div className="rul-hero-actions"><a href="#analyser">Analysator öffnen</a><a href="/data/battery-rul-sample.csv" download>RUL-Beispiel herunterladen</a><a href="/data/battery-telemetry-demo.csv" download>Telemetrie-Beispiel herunterladen</a></div>
         </div>
         <aside className="rul-model-card">
           <span className={model ? "is-ready" : ""}>{model ? "MODELL BEREIT" : "MODELL WIRD GELADEN"}</span>
@@ -579,7 +579,8 @@ export default function RULPrototype() {
             <span>ANWENDUNGSFALL</span>
             <h3>Unabhängige Prüfung von Batteriedaten</h3>
             <dl><div><dt>Akteur</dt><dd>Externe Testperson</dd></div><div><dt>Eingabe</dt><dd>Ein CSV-Datensatz</dd></div><div><dt>Ziel</dt><dd>Qualität prüfen und ein belastbares Ergebnis erhalten</dd></div><div><dt>Datenschutz</dt><dd>Lokale Verarbeitung im Browser</dd></div></dl>
-            <a href="/data/battery-rul-sample.csv" download>Test-CSV herunterladen</a>
+            <a href="/data/battery-rul-sample.csv" download>RUL-Testdatei herunterladen</a>
+            <a href="/data/battery-telemetry-demo.csv" download>Telemetrie-Testdatei herunterladen</a>
           </aside>
           <ol>
             <li><b>Datei vorbereiten</b><p>Verwenden Sie eine kommagetrennte <code>.csv</code>-Datei mit einer Kopfzeile. Der Analysator akzeptiert Dateien bis 512 GB und liest höchstens die ersten 100.000 Datenzeilen blockweise ein.</p></li>
@@ -595,7 +596,7 @@ export default function RULPrototype() {
           <div><span>AUSGABE B</span><h3>Telemetrieprofil</h3><p>Erscheint bei Zeit-, Spannungs-, Strom-, Temperatur-, Leistungs-, Kapazitäts- oder ähnlichen Signalen. Angezeigt werden Struktur, Wertebereiche, Vollständigkeit und eine Signalvorschau.</p></div>
           <div><span>AUSGABE C</span><h3>Universelles Profil</h3><p>Erscheint bei jeder anderen gültigen CSV-Datei. Der Bericht zeigt erkannte Datentypen, eindeutige Werte, fehlende Daten, numerische Statistiken, Warnungen und einen exportierbaren Bericht.</p></div>
         </div>
-        <div className="rul-guide-actions"><a href="#analyser">CSV-Test starten</a><a href="/data/battery-rul-sample.csv" download>Geprüftes Beispiel verwenden</a></div>
+        <div className="rul-guide-actions"><a href="#analyser">CSV-Test starten</a><a href="/data/battery-rul-sample.csv" download>Beispiel 1 · RUL-Schema</a><a href="/data/battery-telemetry-demo.csv" download>Beispiel 2 · Telemetrie</a></div>
       </section>
 
       {analysis && analysis.mode === "rul" && analysis.latest && model && chart && <>
