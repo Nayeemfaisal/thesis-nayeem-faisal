@@ -24,6 +24,9 @@ test("server-renders the portfolio with complete metadata", async () => {
   assert.doesNotMatch(html, /CV — add document|Email — add address/);
   assert.match(html, /property="og:image" content="https:\/\/nayeemfaisal\.com\/og\.jpg"/);
   assert.match(html, /class="nf-logo"[^>]*>[\s\S]*?nayeem-logo\.png/);
+  assert.match(html, /aria-label="Seitensprache auswählen"/);
+  assert.match(html, />English<\/option>/);
+  assert.match(html, />বাংলা<\/option>/);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape/);
 });
 
