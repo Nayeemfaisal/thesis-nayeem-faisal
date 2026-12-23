@@ -18,6 +18,7 @@ test("server-renders the portfolio with complete metadata", async () => {
   assert.match(html, /Daten,/);
   assert.match(html, /Meine Projekte entdecken/);
   assert.match(html, /RUL-Prognose für Lithium-Batterien/);
+  assert.match(html, /AUGSBURG, DEUTSCHLAND · FORSCHUNG IN LITAUEN/);
   assert.match(html, /TuTime/);
   assert.match(html, /etwas[\s\S]*Sinnvolles entwickeln/);
   assert.match(html, /mailto:nayeem\.faisal@tha\.de/);

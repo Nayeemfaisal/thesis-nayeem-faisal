@@ -74,7 +74,7 @@ export default function Home() {
 
     <section className="nf-hero" id="top">
       <PortfolioScene onReady={sceneReady}/>
-      <div className="nf-heroMeta"><span>PORTFOLIO / 2026</span><span>AUGSBURG, DEUTSCHLAND</span></div>
+      <div className="nf-heroMeta"><span>PORTFOLIO / 2026</span><span>AUGSBURG, DEUTSCHLAND · FORSCHUNG IN LITAUEN</span></div>
       <div className="nf-heroCopy"><p>Nayeem Faisal</p><h1><span>Daten,</span><br/><em>Intelligenz</em><br/><span>und Ideen verbinden.</span></h1><a href="#work">Meine Projekte entdecken <span>↓</span></a></div>
       <div className="nf-heroMark" aria-hidden="true"><img src="/nayeem-logo.png" alt=""/><span>PERSÖNLICHES ZEICHEN</span><small>DATEN · INTELLIGENZ · SYSTEME</small></div>
       <p className="nf-scrollNote">SCROLLEN, UM DAS SYSTEM ZU FORMEN</p>
@@ -118,7 +118,7 @@ export default function Home() {
 
     <section className="nf-contact nf-reveal" id="contact">
       <p className="nf-label">05 / KONTAKT</p><h2>Lassen Sie uns<br/><em><span>etwas</span> <span>Sinnvolles entwickeln.</span></em></h2>
-      <div className="nf-contactGrid"><div><span>VERNETZEN</span><a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a><a href={github} target="_blank" rel="noreferrer">GitHub</a></div><div><span>DIREKT</span><a className="nf-email" href={`mailto:${email}`}>{email}</a></div><div><span>STANDORT</span><p>Augsburg, Deutschland</p><p>Offen für einen fachlichen Austausch</p></div></div>
+      <div className="nf-contactGrid"><div><span>VERNETZEN</span><a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a><a href={github} target="_blank" rel="noreferrer">GitHub</a></div><div><span>DIREKT</span><a className="nf-email" href={`mailto:${email}`}>{email}</a></div><div><span>STANDORT</span><p>Augsburg, Deutschland</p><p>Derzeitige Thesis-Forschung in Litauen</p></div></div>
       <a className="nf-emailCta" href={`mailto:${email}`}><span>GESPRÄCH BEGINNEN</span><b>↗</b></a>
       <a className="nf-portrait" href={linkedin} target="_blank" rel="noreferrer"><img src="/nayeem-brand-portrait.webp" alt="Nayeem Faisal"/><span>PROFIL ANSEHEN</span></a>
     </section>
