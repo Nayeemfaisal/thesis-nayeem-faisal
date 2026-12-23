@@ -68,7 +68,7 @@ export default function Home() {
     <div className={`nf-loader ${ready ? "is-ready" : ""}`} aria-hidden={ready}><img src="/nayeem-logo.png" alt=""/><i/><small>Website wird vorbereitet</small></div>
     <header className="nf-nav">
       <a href="#top" className="nf-logo" aria-label="Startseite von Nayeem Faisal"><img src="/nayeem-logo.png" alt=""/><span><b>NAYEEM</b><small>FAISAL</small></span></a>
-      <nav aria-label="Hauptnavigation"><a href="#about">Über mich</a><a href="#work">Projekte</a><a href="#capabilities">Kompetenzen</a><a href="/internship">Erfahrung</a></nav>
+      <nav aria-label="Hauptnavigation"><a href="#about">Über mich</a><a href="#lithuania-research">Aktuelle Forschung</a><a href="#work">Projekte</a><a href="#capabilities">Kompetenzen</a><a href="/internship">Erfahrung</a></nav>
       <a href="#ask" className="nf-navContact">Nayeem fragen</a>
     </header>
 
@@ -85,12 +85,17 @@ export default function Home() {
       <div><h2>Ein angehender Technologieexperte an der Schnittstelle von Systemen, Informationen und Menschen.</h2><p>Ich studiere Internationale Wirtschaftsinformatik an der Technischen Hochschule Augsburg. Meine Interessen umfassen Softwareentwicklung, Datenpipelines, künstliche Intelligenz und Forschung – mit dem Ziel, komplexe Informationen in nützliche und verständliche Systeme zu überführen.</p></div>
     </section>
 
+    <section className="nf-researchNow nf-reveal" id="lithuania-research">
+      <p className="nf-label">AKTUELL / LITAUEN</p>
+      <div><p className="nf-researchStatus">FORSCHUNG LÄUFT</p><h2>Derzeit forsche ich in Litauen für meine Bachelorarbeit.</h2><p>Im Mittelpunkt steht die Prognose der Restlebensdauer von Lithium-Ionen-Batterien. Die Forschung, Validierung und Dokumentation werden derzeit weitergeführt; die Thesis ist noch nicht eingereicht.</p><a href="/thesis">Laufenden Forschungsstand ansehen <span>↗</span></a></div>
+    </section>
+
     <div className="nf-marquee" aria-hidden="true"><div><span>DATEN GEBEN RICHTUNG</span><i>✦</i><span>FORSCHUNG SCHAFFT NACHWEISE</span><i>✦</i><span>IDEEN WERDEN SYSTEME</span><i>✦</i><span>DATEN GEBEN RICHTUNG</span><i>✦</i><span>FORSCHUNG SCHAFFT NACHWEISE</span><i>✦</i><span>IDEEN WERDEN SYSTEME</span><i>✦</i></div></div>
 
     <section className="nf-work" id="work">
       <header className="nf-reveal"><p className="nf-label">02 / AUSGEWÄHLTE PROJEKTE</p><h2>Ideen werden<br/>anwendbar.</h2></header>
       <article className="nf-project nf-projectBlue nf-reveal" data-link="available">
-        <div className="nf-projectIndex">01</div><div className="nf-projectCopy"><p>ENERGIEPROGNOSE · BACHELORARBEIT</p><h3>RUL-Prognose für Lithium-Batterien</h3><span>Eigenständige Forschung mit realen Batteriedaten, einem synthetischen Datensatz mit 100.000 Zeilen, explorativer Analyse sowie vergleichender LSTM- und XGBoost-Modellierung.</span><a href="/thesis">Finale Thesis erkunden</a></div>
+        <div className="nf-projectIndex">01</div><div className="nf-projectCopy"><p>LAUFENDE FORSCHUNG · BACHELORARBEIT</p><h3>RUL-Prognose für Lithium-Batterien</h3><span>Derzeit in Litauen weitergeführte Forschung mit realen Batteriedaten, einem synthetischen Datensatz mit 100.000 Zeilen, explorativer Analyse sowie vergleichender LSTM- und XGBoost-Modellierung.</span><a href="/thesis">Aktuellen Forschungsstand erkunden</a></div>
         <div className="nf-projectVisual" aria-hidden="true"><i/><i/><i/><b>100k</b><small>SYNTHETISCHE ZEILEN / RUL-FORSCHUNG</small></div>
       </article>
       <article className="nf-project nf-projectLight nf-reveal">

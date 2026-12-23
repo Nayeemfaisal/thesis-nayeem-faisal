@@ -37,7 +37,9 @@ test("keeps the thesis and software routes available", async () => {
   assert.equal(internship.status, 200);
   const thesisHtml = await thesis.text();
   assert.match(thesisHtml, /Entwicklung und Bewertung von Machine-Learning-Modellen/);
-  assert.match(thesisHtml, /87-seitige/);
+  assert.match(thesisHtml, /Laufende Forschung in Litauen/);
+  assert.match(thesisHtml, /97-seitige/);
+  assert.match(thesisHtml, /noch nicht eingereicht/);
   assert.match(thesisHtml, /WISSENSINDEX/);
   assert.match(thesisHtml, /Eine zusammenhängende Nachweiskette/);
   assert.match(thesisHtml, /WEG ZU STÄRKERER AKADEMISCHER VALIDIERUNG/);
